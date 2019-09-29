@@ -5,7 +5,9 @@ When you first launch Wonderdraft, you will be met by a loading screen followed 
 
 At this time, I recommend navigating around the map. Try `Middle Mouse+Drag` or `Spacebar+Left Mouse+Drag` to move the map. Then, try `Ctrl+Mouse Wheel` to zoom in out and of the map. It should begin to feel like navigating Google Maps.
 
-> If after generating a landmass, 
+Now, let's try creating a basic world map. First, recenter the map with `Ctrl+0`. Then, click on the **Landmass Wizard** icon on the left toolbar. Your **Tool Options** panel (on the right side of the window) will change to a new set of options. Select the World option from the **Pattern** dropdown. Click the large Generate button below. Wait several seconds for the computer to work and you should see a world map on screen.
+
+> If after generating a landmass, no landmass appears except a glowing outline of a landmass, your graphics card has an outdated driver. Please go to the graphic card manufacturer's website to download the latest drivers from Nvidia, AMD, or Intel.
 
 ## Suggested Workflow
 While you can work in any sequence in Wonderdraft, if you have not created a fantasy map before, consider the following workflow.
@@ -18,5 +20,3 @@ While you can work in any sequence in Wonderdraft, if you have not created a fan
 8. Add Settlements
 9. Add Labels
 10. Export to Image
-
-# Hotkeys
