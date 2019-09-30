@@ -5,6 +5,8 @@ Key|Action|
 Middle click + Drag|Pan|
 Spacebar + Left click + Drag|Pan|
 Ctrl + Mouse wheel|Zoom|
+Ctrl + Minus|Zoom out|
+Ctrl + Plus|Zoom in|
 Ctrl + N|New map|
 Ctrl + S|Save map|
 Ctrl + Shift + S|Save as|
@@ -47,7 +49,7 @@ Key|Action|
 :--|:--|
 Alt|Reverse raise/lower|
 
-## Symbols Tools
+## Symbols/Mountain/Tree Tools
 Key|Action|
 :--|:--|
 [ or Mouse wheel down|Decrease symbol size|
@@ -61,6 +63,8 @@ Shift + Mouse wheel|Cycle symbols|
 ## River/Path Tools
 Key|Action|
 :--|:--|
+Left click|Create new river or next point|
+Double click or Right click|Finish river/path|
 [ or Mouse wheel down|Decrease size|
 ] or Mouse wheel up|Increase size|
 Shift + Mouse wheel|Cycle river and path shapes|
@@ -69,6 +73,10 @@ ESC|Cancel|
 ## Label Tool
 Key|Action|
 :--|:--|
+Left click|New label or edit label|
+Enter|Confirm text|
+Backspace|Delete character|
+Shift + Enter|New line|
 Alt + Left click + Drag|Rotate label|
 Shift + Alt + Left click + Drag|Snap rotate label|
 Ctrl + Left click + Drag|Move label|
