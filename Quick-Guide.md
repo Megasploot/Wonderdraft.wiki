@@ -15,7 +15,7 @@ Now, let's try creating a basic world map. First, recenter the map with `Ctrl+0`
 To help you draw your map, Wonderdraft comes with a full suite of tools. The top left corner has a list of tabs, **Water, Landmass, Symbols, Labels,** and **Overlay**. Click these tab items will change the toolbar to show tools designed for each of these categories. E.g. You select the **Symbols** tab and **Mountain Tool** to start drawing mountains. `Left click+Drag` anywhere on the canvas to create a mountain range.
 
 ### Saving
-Saving the map allows you to continue modifying the map in future sessions. Click _Save_ from the top menu or `Ctrl+S` to open the Save Dialog.
+Saving the map allows you to continue modifying the map in future sessions. Click _Save_ from the top menu or `Ctrl+S` to open the Save Dialog. By default, Wonderdraft will save the map in the 'maps' folder inside the 'user folder'. For Windows, it is located in `%AppData%/Wonderdraft/maps`.
 
 ### Exporting
 To display or print your map outside of Wonderdraft, you will want to export the map to another format. Click _Export_ from the top menu or press `Ctrl+E` to bring up the Export options. Use the default settings for most exports. You will be prompted to choose a name and a format (jpg or png). Note the location of the folder to find the exported image afterwards. 
