@@ -36,21 +36,46 @@ L|Label Tool|
 S|Symbol Tool|
 E|Symbol Eraser|
 
-**Editing**
-
+### Landmass/Water Brushes
 Key|Action|
 :--|:--|
-Shift + Mouse wheel|Cycle river and path shapes|
-Alt + Mouse 1|Reverse raise/lower|
 [ or Mouse Wheel Down|Decrease brush size|
 ] or Mouse Wheel Up|Increase brush size|
+
+### Raise/Lower Landmass
+Alt|Reverse raise/lower|
+
+## Symbols Tools
+Key|Action|
+:--|:--|
+[ or Mouse Wheel Down|Decrease symbol size|
+] or Mouse Wheel Up|Increase symbol size|
 Alt|Mirror symbol|
+Spacebar + Mouse Wheel|Rotate symbols|
 , (Comma) and . (Period)|Rotate symbol|
 / (Slash)|Reset symbol rotation|
-Shift + Mouse wheel|Cycle symbols|
-Mouse wheel|Change symbol/brush size|
+Shift + Mouse Wheel|Cycle symbols|
+
+## River/Path Tools
+Key|Action|
+:--|:--|
+[ or Mouse Wheel Down|Decrease size|
+] or Mouse Wheel Up|Increase size|
+Shift + Mouse wheel|Cycle river and path shapes|
+ESC|Cancel|
+
+## Label Tool
+Key|Action|
+:--|:--|
 Alt + Mouse 1|Rotate label|
 Shift + Alt + Mouse 1|Snap rotate label|
 Ctrl + Mouse 1|Move label|
-ESC | Deselect object
-Del or Backspace | Delete selection
+
+## Move/Select Symbols Tool
+Key|Action|
+:--|:--|
+ESC|Deselect object|
+Del or Backspace|Delete selection|
+Shift + Drag|Clone selected symbols|
+Shift + Up|Shift symbol layer up|
+Shift + Down|Shift symbol layer down|
