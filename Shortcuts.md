@@ -2,17 +2,17 @@
 
 Key|Action|
 :--|:--|
-Middle mouse|Pan|
-Spacebar + Mouse 1|Pan|
+Middle click + Drag|Pan|
+Spacebar + Left click + Drag|Pan|
 Ctrl + Mouse wheel|Zoom|
 Ctrl + N|New map|
 Ctrl + S|Save map|
 Ctrl + Shift + S|Save as|
 Ctrl + I|Import heightmap|
 Ctrl + E|Export map|
-Ctrl + O|Open Map|
-Ctrl + 0|Fit Map to Screen|
-Ctrl + 1|Reset to 100% Zoom|
+Ctrl + O|Open map|
+Ctrl + 0|Fit map to screen|
+Ctrl + 1|Reset to 100% zoom|
 Ctrl + Z|Undo|
 Ctrl + Y|Redo|
 
@@ -39,37 +39,39 @@ E|Symbol Eraser|
 ### Landmass/Water Brushes
 Key|Action|
 :--|:--|
-[ or Mouse Wheel Down|Decrease brush size|
-] or Mouse Wheel Up|Increase brush size|
+[ or Mouse wheel down|Decrease brush size|
+] or Mouse wheel up|Increase brush size|
 
 ### Raise/Lower Landmass
+Key|Action|
+:--|:--|
 Alt|Reverse raise/lower|
 
 ## Symbols Tools
 Key|Action|
 :--|:--|
-[ or Mouse Wheel Down|Decrease symbol size|
-] or Mouse Wheel Up|Increase symbol size|
+[ or Mouse wheel down|Decrease symbol size|
+] or Mouse wheel up|Increase symbol size|
 Alt|Mirror symbol|
-Spacebar + Mouse Wheel|Rotate symbols|
+Spacebar + Mouse wheel|Rotate symbols|
 , (Comma) and . (Period)|Rotate symbol|
 / (Slash)|Reset symbol rotation|
-Shift + Mouse Wheel|Cycle symbols|
+Shift + Mouse wheel|Cycle symbols|
 
 ## River/Path Tools
 Key|Action|
 :--|:--|
-[ or Mouse Wheel Down|Decrease size|
-] or Mouse Wheel Up|Increase size|
+[ or Mouse wheel down|Decrease size|
+] or Mouse wheel up|Increase size|
 Shift + Mouse wheel|Cycle river and path shapes|
 ESC|Cancel|
 
 ## Label Tool
 Key|Action|
 :--|:--|
-Alt + Mouse 1|Rotate label|
-Shift + Alt + Mouse 1|Snap rotate label|
-Ctrl + Mouse 1|Move label|
+Alt + Left click + Drag|Rotate label|
+Shift + Alt + Left click + Drag|Snap rotate label|
+Ctrl + Left click + Drag|Move label|
 
 ## Move/Select Symbols Tool
 Key|Action|
@@ -79,3 +81,8 @@ Del or Backspace|Delete selection|
 Shift + Drag|Clone selected symbols|
 Shift + Up|Shift symbol layer up|
 Shift + Down|Shift symbol layer down|
+Mouse wheel|Change selected symbol size|
+Up|Nudge selection up|
+Down|Nudge selection down|
+Left|Nudge selection left|
+Right|Nudge selection right|
