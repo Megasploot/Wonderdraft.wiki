@@ -49,7 +49,7 @@ Key|Action|
 :--|:--|
 Alt|Reverse raise/lower|
 
-## Symbols/Mountain/Tree Tools
+### Symbols/Mountain/Tree Tools
 Key|Action|
 :--|:--|
 [ or Mouse wheel down|Decrease symbol size|
@@ -70,7 +70,7 @@ Double click or Right click|Finish river/path|
 Shift + Mouse wheel|Cycle river and path shapes|
 ESC|Cancel|
 
-## Label Tool
+### Label Tool
 Key|Action|
 :--|:--|
 Left click|New label or edit label|
@@ -81,7 +81,7 @@ Alt + Left click + Drag|Rotate label|
 Shift + Alt + Left click + Drag|Snap rotate label|
 Ctrl + Left click + Drag|Move label|
 
-## Move/Select Symbols Tool
+### Move/Select Symbols Tool
 Key|Action|
 :--|:--|
 ESC|Deselect object|
