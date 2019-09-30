@@ -60,7 +60,7 @@ Spacebar + Mouse wheel|Rotate symbols|
 / (Slash)|Reset symbol rotation|
 Shift + Mouse wheel|Cycle symbols|
 
-## River/Path Tools
+### River/Path Tools
 Key|Action|
 :--|:--|
 Left click|Create new river or next point|
@@ -69,6 +69,8 @@ Double click or Right click|Finish river/path|
 ] or Mouse wheel up|Increase size|
 Shift + Mouse wheel|Cycle river and path shapes|
 ESC|Cancel|
+Alt|Straighten path|
+Alt + Shift|Snap to 45 degrees|
 
 ### Label Tool
 Key|Action|
