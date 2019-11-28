@@ -12,7 +12,7 @@ Now, let's try creating a basic world map. First, recenter the map with `Ctrl+0`
 > If after generating a landmass, no landmass appears except a glowing outline of a landmass, your graphics card has an outdated driver. Please go to the graphic card manufacturer's website to download the latest drivers from Nvidia, AMD, or Intel.
 
 ### Drawing
-To help you draw your map, Wonderdraft comes with a full suite of tools. The top left corner has a list of tabs, **Water, Landmass, Symbols, Labels,** and **Overlay**. Click these tab items will change the toolbar to show tools designed for each of these categories. E.g. You select the **Symbols** tab and **Mountain Tool** to start drawing mountains. `Left click+Drag` anywhere on the canvas to create a mountain range.
+To help you draw your map, Wonderdraft comes with a full suite of tools. The top left corner has a list of tabs, **Water, Landmass, Symbols, Labels,** and **Overlay**. Clicking these tab items will change the toolbar to show tools designed for each of these categories. E.g. You select the **Symbols** tab and **Mountain Tool** to start drawing mountains. `Left click+Drag` anywhere on the canvas to create a mountain range.
 
 ### Saving
 Saving the map allows you to continue modifying the map in future sessions. Click _Save_ from the top menu or `Ctrl+S` to open the Save Dialog. By default, Wonderdraft will save the map in the 'maps' folder inside the 'user folder'. For Windows, it is located in `%AppData%/Wonderdraft/maps`.
